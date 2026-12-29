@@ -1,4 +1,5 @@
-ARG NODE_VERSION=lts
+# Pinned to the Node major in .nvmrc. Do not use `lts`: newer LTS majors no longer ship corepack.
+ARG NODE_VERSION=22
 
 # Create build stage
 FROM node:${NODE_VERSION} AS build
