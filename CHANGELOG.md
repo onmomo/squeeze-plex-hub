@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.58.0](https://github.com/onmomo/squeeze-plex-hub/compare/v1.57.0...v1.58.0) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** bump nuxt to 4.7.1 so the build works with vite 8.4 ([49fa981](https://github.com/onmomo/squeeze-plex-hub/commit/49fa98169564860d91c42e2cab4c222b4982b9d8))
+
 ## [1.57.0](https://github.com/onmomo/squeeze-plex-hub/compare/v1.56.0...v1.57.0) (2026-12-29)
 
 
