@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.57.0](https://github.com/onmomo/squeeze-plex-hub/compare/v1.56.0...v1.57.0) (2026-12-29)
+
+
+### Bug Fixes
+
+* **docker:** build on the native platform to unblock the arm64 image ([73c5d71](https://github.com/onmomo/squeeze-plex-hub/commit/73c5d71c9f6cc9b5c81e3c70c152f3bf11f505e9))
+
 ## [1.56.0](https://github.com/onmomo/squeeze-plex-hub/compare/v1.55.0...v1.56.0) (2026-12-29)
 
 
