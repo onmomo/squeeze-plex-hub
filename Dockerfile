@@ -1,8 +1,9 @@
 # Pinned to the Node major in .nvmrc. Do not use `lts`: newer LTS majors no longer ship corepack.
 ARG NODE_VERSION=22
 
-# Create build stage
-FROM node:${NODE_VERSION} AS build
+# Create build stage. It runs on the native platform of the builder: the output is plain JavaScript that works on every
+# platform, and the build hangs when it is emulated for arm64.
+FROM --platform=$BUILDPLATFORM node:${NODE_VERSION} AS build
 
 ARG APP_VERSION=latest
 
