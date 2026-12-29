@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.56.0](https://github.com/onmomo/squeeze-plex-hub/compare/v1.55.0...v1.56.0) (2026-12-29)
+
+
+### Bug Fixes
+
+* **docker:** pin Node 22 so corepack is available in the build image ([6e92150](https://github.com/onmomo/squeeze-plex-hub/commit/6e921505e204d3827881c369defc9f4b8cdeba36))
+
 ## [1.55.0](https://github.com/onmomo/squeeze-plex-hub/compare/v1.54.0...v1.55.0) (2026-11-10)
 
 ## [1.54.0](https://github.com/onmomo/squeeze-plex-hub/compare/v1.53.0...v1.54.0) (2026-10-06)
